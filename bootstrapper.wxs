@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+  <Bundle Name="Easy POS Licensing Installer" Version="1.0.0.0" Manufacturer="YourCompany" UpgradeCode="e2b7c3a1-4d5e-6f7a-9b1c-2d3e4f5a6b7c">
+    <BootstrapperApplicationRef Id="WixStandardBootstrapperApplication.RtfLicense" />
+    <Chain>
+      <MsiPackage SourceFile="EasyPOSLicensingInstaller.msi" />
+    </Chain>
+  </Bundle>
+</Wix>
