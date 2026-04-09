@@ -10,6 +10,7 @@
 build/
 target/
 out/
+dist/
 
 # IDE files
 nbproject/private/
